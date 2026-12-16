@@ -1,25 +1,45 @@
+<!DOCTYPE html>
 <html>
-
-<head>
-    <title>Our Customers!</title>
-    <script src="Customers.js" defer></script>
-</head>
-
-<body>
-    <h1>Our Customers!</h1>
-    <form onsubmit="createCustomer(); return false;">
-        <label for="firstName">First Name:</label>
-        <input type="text" id="firstName" required>
-        <br>
-        <label for="lastName">Last Name:</label>
-        <input type="text" id="lastName" required>
-        <br>
-        <label for="state">State:</label>
-        <input type="text" id="state" maxlength="2" required>
-        <br>
-        <br>
-        <input type="submit" name="Add Customer">
-    </form>
-</body>
-
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>
+            Portfolio Explorer
+        </title>
+    </head>
+    
+    <body>
+        <header>
+            <h1>
+                Portfolio Explorer
+            </h1>
+            
+            <nav>
+                <a href="/">Home</a>
+                <a href="/about.html">About</a>
+                <a href="/portfolio.html">Explore Portfolio</a>
+            </nav>
+        </header>
+        
+        <main>
+            <h2>
+                Understand Your Investments
+            </h2>
+            
+            <p>
+                Portfolio Explorer is an educational tool that helps beginners
+                understand investment portfolios, asset allocation, and diversification.
+            </p>
+            
+            <p>
+                Explore different types of investments and learn how they can work
+                together in a portfolio.
+            </p>
+            
+            <a href="/portfolio.html">Explore Your Portfolio</a>
+        </main>
+        
+        <footer>
+            <p>Portfolio Explorer | For educational purposes only.</p>
+        </footer>
+    </body>
 </html>
